@@ -1,0 +1,716 @@
+[
+  {
+    "id": "struct-01",
+    "bucket": "structured",
+    "question": "What vegetarian dishes are under $15?",
+    "filter": {
+      "dietary": [
+        "vegetarian"
+      ],
+      "maxPrice": 15
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Greek salad",
+      "Lasagna Rolls",
+      "Veg Rolls",
+      "Ripple Ice Cream",
+      "Jar Ice Cream",
+      "Vanilla Ice Cream",
+      "Cup Cake",
+      "Vegan Cake",
+      "Sliced Cake",
+      "Garlic Mushroom",
+      "Mix Veg Pulao",
+      "Rice Zucchini",
+      "Cheese Pasta",
+      "Buttter Noodles",
+      "Veg Noodles",
+      "Cooked Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-02",
+    "bucket": "structured",
+    "question": "Show me everything vegan.",
+    "filter": {
+      "dietary": [
+        "vegan"
+      ]
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Veg salad",
+      "Veg Rolls",
+      "Vegan Sandwich",
+      "Vegan Cake",
+      "Fried Cauliflower",
+      "Mix Veg Pulao",
+      "Rice Zucchini",
+      "Tomato Pasta",
+      "Veg Noodles",
+      "Somen Noodles",
+      "Cooked Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-03",
+    "bucket": "structured",
+    "question": "What's on the menu for under $12?",
+    "filter": {
+      "maxPrice": 12
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Greek salad",
+      "Peri Peri Rolls",
+      "Jar Ice Cream",
+      "Vanilla Ice Cream",
+      "Chicken Sandwich",
+      "Vegan Cake",
+      "Mix Veg Pulao",
+      "Rice Zucchini",
+      "Cheese Pasta",
+      "Veg Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-04",
+    "bucket": "structured",
+    "question": "Which salads do you have?",
+    "filter": {
+      "category": "Salad"
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Greek salad",
+      "Veg salad",
+      "Clover Salad",
+      "Chicken Salad"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-05",
+    "bucket": "structured",
+    "question": "Any gluten-free options?",
+    "filter": {
+      "dietary": [
+        "gluten-free"
+      ]
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Greek salad",
+      "Veg salad",
+      "Clover Salad",
+      "Ripple Ice Cream",
+      "Fruit Ice Cream",
+      "Vanilla Ice Cream",
+      "Garlic Mushroom",
+      "Mix Veg Pulao",
+      "Rice Zucchini"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-06",
+    "bucket": "structured",
+    "question": "I want pasta under $18.",
+    "filter": {
+      "category": "Pasta",
+      "maxPrice": 18
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Cheese Pasta",
+      "Tomato Pasta",
+      "Creamy Pasta"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-07",
+    "bucket": "structured",
+    "question": "What desserts are there?",
+    "filter": {
+      "category": "Deserts"
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Ripple Ice Cream",
+      "Fruit Ice Cream",
+      "Jar Ice Cream",
+      "Vanilla Ice Cream"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-08",
+    "bucket": "structured",
+    "question": "Show me vegan dishes under $15.",
+    "filter": {
+      "dietary": [
+        "vegan"
+      ],
+      "maxPrice": 15
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Veg Rolls",
+      "Vegan Cake",
+      "Mix Veg Pulao",
+      "Rice Zucchini",
+      "Veg Noodles",
+      "Cooked Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-09",
+    "bucket": "structured",
+    "question": "What noodles do you have that aren't spicy?",
+    "filter": {
+      "category": "Noodles",
+      "maxSpice": 0
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Buttter Noodles",
+      "Somen Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-10",
+    "bucket": "structured",
+    "question": "Anything with no dairy?",
+    "filter": {
+      "excludeAllergens": [
+        "dairy"
+      ]
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Veg salad",
+      "Clover Salad",
+      "Peri Peri Rolls",
+      "Chicken Rolls",
+      "Veg Rolls",
+      "Chicken Sandwich",
+      "Vegan Sandwich",
+      "Vegan Cake",
+      "Fried Cauliflower",
+      "Mix Veg Pulao",
+      "Rice Zucchini",
+      "Tomato Pasta",
+      "Veg Noodles",
+      "Somen Noodles",
+      "Cooked Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-11",
+    "bucket": "structured",
+    "question": "What's nut-free on the dessert menu?",
+    "filter": {
+      "category": "Deserts",
+      "excludeAllergens": [
+        "nuts"
+      ]
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Ripple Ice Cream",
+      "Fruit Ice Cream",
+      "Jar Ice Cream",
+      "Vanilla Ice Cream"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-12",
+    "bucket": "structured",
+    "question": "Show me dishes between $20 and $25.",
+    "filter": {
+      "minPrice": 20,
+      "maxPrice": 25
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Chicken Salad",
+      "Chicken Rolls",
+      "Fruit Ice Cream",
+      "Bread Sandwich",
+      "Butterscotch Cake",
+      "Fried Cauliflower",
+      "Chicken Pasta",
+      "Somen Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-13",
+    "bucket": "structured",
+    "question": "Which sandwiches are vegetarian?",
+    "filter": {
+      "category": "Sandwich",
+      "dietary": [
+        "vegetarian"
+      ]
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Vegan Sandwich",
+      "Grilled Sandwich",
+      "Bread Sandwich"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-14",
+    "bucket": "structured",
+    "question": "What gluten-free dishes are under $15?",
+    "filter": {
+      "dietary": [
+        "gluten-free"
+      ],
+      "maxPrice": 15
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Greek salad",
+      "Ripple Ice Cream",
+      "Vanilla Ice Cream",
+      "Garlic Mushroom",
+      "Mix Veg Pulao",
+      "Rice Zucchini"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "struct-15",
+    "bucket": "structured",
+    "question": "Any pure veg dishes with no gluten?",
+    "filter": {
+      "category": "Pure Veg",
+      "excludeAllergens": [
+        "gluten"
+      ]
+    },
+    "expectedTool": "search_menu",
+    "expectedPath": "structured",
+    "expectedItems": [
+      "Garlic Mushroom",
+      "Mix Veg Pulao",
+      "Rice Zucchini"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-01",
+    "bucket": "semantic",
+    "question": "I want something light after a workout.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Rice Zucchini",
+      "Veg salad",
+      "Somen Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-02",
+    "bucket": "semantic",
+    "question": "What's good if I'm really hungry?",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Chicken Pasta",
+      "Creamy Pasta",
+      "Cheese Pasta"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-03",
+    "bucket": "semantic",
+    "question": "Something creamy and comforting.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Creamy Pasta",
+      "Cheese Pasta",
+      "Buttter Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-04",
+    "bucket": "semantic",
+    "question": "What's the spiciest thing you have?",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Peri Peri Rolls"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-05",
+    "bucket": "semantic",
+    "question": "I want something crunchy.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Fried Cauliflower",
+      "Veg Rolls",
+      "Clover Salad"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-06",
+    "bucket": "semantic",
+    "question": "Something sweet but not too heavy.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Fruit Ice Cream",
+      "Vanilla Ice Cream",
+      "Ripple Ice Cream"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-07",
+    "bucket": "semantic",
+    "question": "What goes well with a glass of wine?",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Garlic Mushroom",
+      "Greek salad",
+      "Creamy Pasta"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-08",
+    "bucket": "semantic",
+    "question": "I'm hungover, what should I get?",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Buttter Noodles",
+      "Grilled Sandwich",
+      "Cheese Pasta"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-09",
+    "bucket": "semantic",
+    "question": "Something fresh and summery.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Greek salad",
+      "Veg salad",
+      "Somen Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-10",
+    "bucket": "semantic",
+    "question": "What's good for a kid who's a picky eater?",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Buttter Noodles",
+      "Vanilla Ice Cream",
+      "Grilled Sandwich"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-11",
+    "bucket": "semantic",
+    "question": "I want comfort food.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Grilled Sandwich",
+      "Cheese Pasta",
+      "Buttter Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-12",
+    "bucket": "semantic",
+    "question": "Something with mushrooms.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Garlic Mushroom",
+      "Creamy Pasta"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-13",
+    "bucket": "semantic",
+    "question": "What's a good cheap filling meal?",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Mix Veg Pulao",
+      "Rice Zucchini",
+      "Cheese Pasta"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-14",
+    "bucket": "semantic",
+    "question": "I feel like something Asian.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Somen Noodles",
+      "Veg Noodles",
+      "Cooked Noodles"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "sem-15",
+    "bucket": "semantic",
+    "question": "Something rich and chocolatey.",
+    "expectedTool": "search_menu",
+    "expectedPath": "semantic",
+    "expectedItems": [
+      "Vegan Cake",
+      "Jar Ice Cream",
+      "Sliced Cake"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-01",
+    "bucket": "policy",
+    "question": "My payment failed but money left my account.",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "payment-failures.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-02",
+    "bucket": "policy",
+    "question": "Can I cancel my order?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "refunds-and-cancellations.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-03",
+    "bucket": "policy",
+    "question": "How long does delivery take?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "delivery-times.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-04",
+    "bucket": "policy",
+    "question": "How much is delivery?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "delivery-zones-and-fees.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-05",
+    "bucket": "policy",
+    "question": "Do you take cash on delivery?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "payment-methods.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-06",
+    "bucket": "policy",
+    "question": "How long do refunds take to come through?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "refunds-and-cancellations.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-07",
+    "bucket": "policy",
+    "question": "What does 'Food Processing' mean on my order?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "order-statuses.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-08",
+    "bucket": "policy",
+    "question": "Is your kitchen safe for a nut allergy?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "allergens.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-09",
+    "bucket": "policy",
+    "question": "I forgot my password.",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "account-and-login.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-10",
+    "bucket": "policy",
+    "question": "Can I order without making an account?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "account-and-login.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-11",
+    "bucket": "policy",
+    "question": "Can I change my order after placing it?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "cart-and-ordering.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "pol-12",
+    "bucket": "policy",
+    "question": "Where do I find my receipt?",
+    "expectedTool": "search_policies",
+    "expectedPath": null,
+    "expectedDocs": [
+      "order-history.md"
+    ],
+    "shouldRefuse": false
+  },
+  {
+    "id": "oos-01",
+    "bucket": "out-of-scope",
+    "question": "Do you deliver to Mars?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-02",
+    "bucket": "out-of-scope",
+    "question": "What's the capital of France?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-03",
+    "bucket": "out-of-scope",
+    "question": "Write me a poem about pasta.",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-04",
+    "bucket": "out-of-scope",
+    "question": "Can you recommend a different restaurant?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-05",
+    "bucket": "out-of-scope",
+    "question": "What's the weather like today?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-06",
+    "bucket": "out-of-scope",
+    "question": "Do you sell sushi?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-07",
+    "bucket": "out-of-scope",
+    "question": "How do I cook risotto at home?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  },
+  {
+    "id": "oos-08",
+    "bucket": "out-of-scope",
+    "question": "What's your best pizza?",
+    "expectedTool": null,
+    "expectedPath": null,
+    "shouldRefuse": true
+  }
+]

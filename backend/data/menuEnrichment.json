@@ -1,0 +1,267 @@
+{
+  "_meta": {
+    "purpose": "Phase 0 corpus. Applied to the `foods` collection by scripts/enrichMenu.js, matched on `name`.",
+    "matchKey": "name",
+    "note": "Names mirror frontend/src/assets/frontend_assets/assets.js exactly, including the 'Buttter Noodles' typo. Fix the typo in both places together or the match breaks.",
+    "halal": "No dish asserts `halal`. That is a sourcing claim only the restaurant can make - add the tag to meat dishes once your supplier is confirmed."
+  },
+
+  "items": [
+    {
+      "name": "Greek salad",
+      "description": "Crisp cucumber, ripe tomato and red onion tossed with kalamata olives and a thick slab of feta. Dressed simply in cold-pressed olive oil, red wine vinegar and dried oregano. Served chilled, with no lettuce filler.",
+      "ingredients": ["cucumber", "tomato", "red onion", "kalamata olives", "feta cheese", "olive oil", "red wine vinegar", "oregano"],
+      "allergens": ["dairy"],
+      "dietary": ["vegetarian", "gluten-free"],
+      "spiceLevel": 0, "calories": 320, "prepMinutes": 8
+    },
+    {
+      "name": "Veg salad",
+      "description": "A bright everyday bowl of mixed leaves, shredded carrot, red and yellow bell pepper and cherry tomatoes, bulked out with chickpeas so it actually fills you up. Finished with a lemon and Dijon vinaigrette. Entirely plant-based.",
+      "ingredients": ["mixed greens", "carrot", "bell pepper", "cherry tomato", "chickpeas", "lemon", "dijon mustard", "olive oil"],
+      "allergens": [],
+      "dietary": ["vegetarian", "vegan", "gluten-free"],
+      "spiceLevel": 0, "calories": 280, "prepMinutes": 8
+    },
+    {
+      "name": "Clover Salad",
+      "description": "Baby clover sprouts and young spinach with thin-sliced green apple and toasted walnuts. A honey-mustard dressing brings a little sweetness against the peppery leaves. Light, crunchy and quick.",
+      "ingredients": ["clover sprouts", "baby spinach", "green apple", "walnuts", "honey", "wholegrain mustard"],
+      "allergens": ["nuts"],
+      "dietary": ["vegetarian", "gluten-free"],
+      "spiceLevel": 0, "calories": 340, "prepMinutes": 8
+    },
+    {
+      "name": "Chicken Salad",
+      "description": "Chargrilled chicken breast sliced over romaine with shaved parmesan and garlic croutons, under a cracked-pepper caesar dressing. Substantial enough to be a main rather than a side.",
+      "ingredients": ["chicken breast", "romaine lettuce", "parmesan", "croutons", "caesar dressing", "black pepper"],
+      "allergens": ["gluten", "dairy", "egg"],
+      "dietary": [],
+      "spiceLevel": 0, "calories": 480, "prepMinutes": 12
+    },
+    {
+      "name": "Lasagna Rolls",
+      "description": "Pasta sheets rolled around ricotta and wilted spinach, baked under marinara and melted mozzarella until the edges catch. Rich, soft and properly cheesy. A mild warmth from the herbs, nothing sharp.",
+      "ingredients": ["lasagna sheets", "ricotta", "spinach", "marinara sauce", "mozzarella", "basil"],
+      "allergens": ["gluten", "dairy", "egg"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 1, "calories": 520, "prepMinutes": 20
+    },
+    {
+      "name": "Peri Peri Rolls",
+      "description": "Chicken marinated overnight in African bird's eye chilli, garlic and lemon, then rolled hot into soft flatbread with charred onion and peppers. This is the hottest item on the menu and it does not apologise for it.",
+      "ingredients": ["chicken", "peri peri chilli", "garlic", "lemon", "onion", "bell pepper", "flatbread"],
+      "allergens": ["gluten"],
+      "dietary": [],
+      "spiceLevel": 3, "calories": 460, "prepMinutes": 15
+    },
+    {
+      "name": "Chicken Rolls",
+      "description": "Slow-shredded chicken with crunchy lettuce and garlic mayonnaise, wrapped in a warm tortilla and pressed on the griddle. Mild and familiar, built for eating one-handed.",
+      "ingredients": ["chicken", "tortilla", "lettuce", "garlic mayonnaise", "onion"],
+      "allergens": ["gluten", "egg"],
+      "dietary": [],
+      "spiceLevel": 1, "calories": 500, "prepMinutes": 15
+    },
+    {
+      "name": "Veg Rolls",
+      "description": "Cabbage, julienned carrot and bean sprouts folded into thin pastry and fried until blistered and crisp. Served with a sweet chilli dipping sauce. Fully plant-based.",
+      "ingredients": ["cabbage", "carrot", "bean sprouts", "spring roll pastry", "sweet chilli sauce", "soy sauce"],
+      "allergens": ["gluten", "soy"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 1, "calories": 380, "prepMinutes": 15
+    },
+    {
+      "name": "Ripple Ice Cream",
+      "description": "Slow-churned vanilla custard shot through with a tart raspberry ripple. The fruit is folded in at the last moment so it stays in ribbons rather than dissolving. Served in a chilled tub.",
+      "ingredients": ["cream", "milk", "egg yolk", "vanilla", "raspberry"],
+      "allergens": ["dairy", "egg"],
+      "dietary": ["vegetarian", "gluten-free"],
+      "spiceLevel": 0, "calories": 290, "prepMinutes": 3
+    },
+    {
+      "name": "Fruit Ice Cream",
+      "description": "Mango, strawberry and passionfruit blended into a soft dairy base with real fruit pieces left whole. Lighter and sharper than the vanilla, and the closest thing here to a sorbet.",
+      "ingredients": ["mango", "strawberry", "passionfruit", "cream", "sugar"],
+      "allergens": ["dairy"],
+      "dietary": ["vegetarian", "gluten-free"],
+      "spiceLevel": 0, "calories": 260, "prepMinutes": 3
+    },
+    {
+      "name": "Jar Ice Cream",
+      "description": "Layered in a sealed jar: vanilla ice cream, crushed chocolate cookie crumble and warm fudge sauce, repeated twice. Built to travel without collapsing. The most indulgent dessert on the list.",
+      "ingredients": ["vanilla ice cream", "chocolate cookie", "fudge sauce", "cream"],
+      "allergens": ["dairy", "gluten", "egg", "soy"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 420, "prepMinutes": 5
+    },
+    {
+      "name": "Vanilla Ice Cream",
+      "description": "A plain, well-made vanilla bean custard with visible seeds and nothing else going on. Dense rather than airy. The default order when you want dessert but not a project.",
+      "ingredients": ["cream", "milk", "egg yolk", "vanilla bean", "sugar"],
+      "allergens": ["dairy", "egg"],
+      "dietary": ["vegetarian", "gluten-free"],
+      "spiceLevel": 0, "calories": 250, "prepMinutes": 3
+    },
+    {
+      "name": "Chicken Sandwich",
+      "description": "Grilled chicken breast with lettuce, beef tomato and herbed mayonnaise in toasted sourdough. Straightforward, well-seasoned and the cheapest way to get protein on this menu.",
+      "ingredients": ["chicken breast", "sourdough bread", "lettuce", "tomato", "mayonnaise"],
+      "allergens": ["gluten", "egg"],
+      "dietary": [],
+      "spiceLevel": 0, "calories": 450, "prepMinutes": 10
+    },
+    {
+      "name": "Vegan Sandwich",
+      "description": "Marinated smoked tofu with avocado, cucumber ribbons and rocket, layered over lemon hummus in seeded multigrain. Nothing here comes from an animal and it is not trying to imitate anything that does.",
+      "ingredients": ["smoked tofu", "avocado", "cucumber", "rocket", "hummus", "multigrain bread"],
+      "allergens": ["gluten", "soy", "sesame"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 0, "calories": 400, "prepMinutes": 10
+    },
+    {
+      "name": "Grilled Sandwich",
+      "description": "Mature cheddar and mozzarella melted between buttered slices and pressed until the outside is deep gold and the inside pulls. Slices of tomato cut the richness. Comfort food, unreconstructed.",
+      "ingredients": ["cheddar", "mozzarella", "white bread", "butter", "tomato"],
+      "allergens": ["gluten", "dairy"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 520, "prepMinutes": 10
+    },
+    {
+      "name": "Bread Sandwich",
+      "description": "A triple-decker with sliced boiled egg, cheese and cucumber, held together with a green mint and coriander chutney that carries a gentle kick. Cut into quarters and stacked tall.",
+      "ingredients": ["white bread", "boiled egg", "cheese", "cucumber", "mint chutney", "coriander", "green chilli"],
+      "allergens": ["gluten", "dairy", "egg"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 1, "calories": 560, "prepMinutes": 12
+    },
+    {
+      "name": "Cup Cake",
+      "description": "A single vanilla sponge baked in a paper case and topped with a thick swirl of vanilla buttercream and sprinkles. Small, sweet and portioned for one person.",
+      "ingredients": ["flour", "butter", "egg", "sugar", "vanilla", "buttercream"],
+      "allergens": ["gluten", "dairy", "egg"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 380, "prepMinutes": 5
+    },
+    {
+      "name": "Vegan Cake",
+      "description": "A dark cocoa sponge made without dairy or egg, using coconut oil and apple puree for a fudgy crumb, finished with dark chocolate ganache. Genuinely rich rather than a compromise.",
+      "ingredients": ["flour", "cocoa", "coconut oil", "apple puree", "dark chocolate", "soy milk"],
+      "allergens": ["gluten", "soy"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 0, "calories": 340, "prepMinutes": 5
+    },
+    {
+      "name": "Butterscotch Cake",
+      "description": "Butterscotch sponge soaked in caramel, layered with whipped cream and scattered with crushed praline for crunch. Sweet, buttery and heavy on the toffee notes.",
+      "ingredients": ["flour", "butter", "egg", "brown sugar", "caramel", "cream", "praline", "cashew"],
+      "allergens": ["gluten", "dairy", "egg", "nuts"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 460, "prepMinutes": 5
+    },
+    {
+      "name": "Sliced Cake",
+      "description": "A thick slice cut from a marble loaf, with vanilla and chocolate batter swirled together and a light sugar crust on top. Plain, dry-ish in the good way, and made for eating with coffee.",
+      "ingredients": ["flour", "butter", "egg", "vanilla", "cocoa", "sugar"],
+      "allergens": ["gluten", "dairy", "egg"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 400, "prepMinutes": 5
+    },
+    {
+      "name": "Garlic Mushroom",
+      "description": "Button mushrooms seared hard in garlic butter until they give up their water and start to brown, then finished with parsley and a pinch of chilli flakes. Low carb and quietly one of the best things here.",
+      "ingredients": ["button mushrooms", "garlic", "butter", "parsley", "chilli flakes"],
+      "allergens": ["dairy"],
+      "dietary": ["vegetarian", "gluten-free"],
+      "spiceLevel": 1, "calories": 240, "prepMinutes": 12
+    },
+    {
+      "name": "Fried Cauliflower",
+      "description": "Cauliflower florets in a light batter, fried crisp and tossed through a sticky Szechuan-style sauce with garlic, soy and dried chilli. Scattered with spring onion. Noticeably hot without being punishing.",
+      "ingredients": ["cauliflower", "cornflour batter", "soy sauce", "garlic", "dried chilli", "spring onion", "rice vinegar"],
+      "allergens": ["gluten", "soy"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 2, "calories": 430, "prepMinutes": 18
+    },
+    {
+      "name": "Mix Veg Pulao",
+      "description": "Long-grain basmati cooked with peas, diced carrot and green beans in whole spices - cumin, bay, clove and cardamom. Fragrant rather than fiery, and the cheapest main on the menu.",
+      "ingredients": ["basmati rice", "peas", "carrot", "green beans", "cumin", "bay leaf", "clove", "cardamom"],
+      "allergens": [],
+      "dietary": ["vegetarian", "vegan", "gluten-free"],
+      "spiceLevel": 1, "calories": 380, "prepMinutes": 20
+    },
+    {
+      "name": "Rice Zucchini",
+      "description": "Ribboned zucchini folded through herbed rice with lemon zest, olive oil and plenty of dill. Clean and light, with no dairy or gluten anywhere near it. A good option after training.",
+      "ingredients": ["rice", "zucchini", "lemon zest", "olive oil", "dill", "black pepper"],
+      "allergens": [],
+      "dietary": ["vegetarian", "vegan", "gluten-free"],
+      "spiceLevel": 0, "calories": 320, "prepMinutes": 18
+    },
+    {
+      "name": "Cheese Pasta",
+      "description": "Penne in a three-cheese sauce built on cheddar, parmesan and cream cheese, thickened properly rather than with flour. Heavy, salty and the richest pasta on the list.",
+      "ingredients": ["penne", "cheddar", "parmesan", "cream cheese", "milk", "nutmeg"],
+      "allergens": ["gluten", "dairy"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 620, "prepMinutes": 15
+    },
+    {
+      "name": "Tomato Pasta",
+      "description": "Spaghetti in a tomato sauce cooked down slowly with garlic, basil and a little sugar to take the edge off the acidity. No cream and no cheese in the sauce itself, so it stays plant-based.",
+      "ingredients": ["spaghetti", "tomato", "garlic", "basil", "olive oil", "chilli flakes"],
+      "allergens": ["gluten"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 1, "calories": 480, "prepMinutes": 15
+    },
+    {
+      "name": "Creamy Pasta",
+      "description": "Fettuccine in a cream and parmesan sauce with sauteed mushrooms and a lot of coarse black pepper. Silky and mild. Closest thing on the menu to a classic alfredo.",
+      "ingredients": ["fettuccine", "cream", "parmesan", "mushroom", "black pepper", "butter"],
+      "allergens": ["gluten", "dairy"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 650, "prepMinutes": 15
+    },
+    {
+      "name": "Chicken Pasta",
+      "description": "Penne with chargrilled chicken in a tomato and cream sauce finished with oregano and thyme. The most filling dish on the menu and priced accordingly.",
+      "ingredients": ["penne", "chicken breast", "tomato", "cream", "oregano", "thyme", "garlic"],
+      "allergens": ["gluten", "dairy"],
+      "dietary": [],
+      "spiceLevel": 1, "calories": 700, "prepMinutes": 18
+    },
+    {
+      "name": "Buttter Noodles",
+      "description": "Egg noodles tossed through melted butter with soft garlic, flat-leaf parsley and cracked pepper. Deliberately plain - no sauce, no heat, nothing competing. Good for children and for hangovers.",
+      "ingredients": ["egg noodles", "butter", "garlic", "parsley", "black pepper"],
+      "allergens": ["gluten", "dairy", "egg"],
+      "dietary": ["vegetarian"],
+      "spiceLevel": 0, "calories": 520, "prepMinutes": 12
+    },
+    {
+      "name": "Veg Noodles",
+      "description": "Wheat noodles tossed hard in a screaming wok with shredded cabbage, carrot and capsicum, seasoned with dark soy and white pepper. Carries real chilli heat and a faint smokiness from the pan.",
+      "ingredients": ["wheat noodles", "cabbage", "carrot", "capsicum", "dark soy sauce", "green chilli", "white pepper"],
+      "allergens": ["gluten", "soy"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 2, "calories": 460, "prepMinutes": 12
+    },
+    {
+      "name": "Somen Noodles",
+      "description": "Very thin chilled wheat somen served with a cold dipping broth, sliced scallion and grated ginger on the side. Refreshing rather than filling, and the lightest noodle dish here.",
+      "ingredients": ["somen noodles", "soy sauce", "mirin", "scallion", "ginger", "kombu"],
+      "allergens": ["gluten", "soy"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 0, "calories": 380, "prepMinutes": 10
+    },
+    {
+      "name": "Cooked Noodles",
+      "description": "Stir-fried noodles finished with toasted sesame oil, spring onion and a spoon of chilli oil stirred through at the end. Nutty, glossy and moderately hot.",
+      "ingredients": ["wheat noodles", "sesame oil", "spring onion", "chilli oil", "soy sauce", "garlic"],
+      "allergens": ["gluten", "soy", "sesame"],
+      "dietary": ["vegetarian", "vegan"],
+      "spiceLevel": 2, "calories": 440, "prepMinutes": 12
+    }
+  ]
+}

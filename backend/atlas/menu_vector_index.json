@@ -1,0 +1,10 @@
+{
+  "fields": [
+    { "type": "vector", "path": "embedding", "numDimensions": 1024, "similarity": "cosine" },
+    { "type": "filter", "path": "category" },
+    { "type": "filter", "path": "price" },
+    { "type": "filter", "path": "dietary" },
+    { "type": "filter", "path": "allergens" },
+    { "type": "filter", "path": "spiceLevel" }
+  ]
+}
