@@ -1,0 +1,457 @@
+[
+  {
+    "name": "Greek salad",
+    "price": 12,
+    "category": "Salad",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "calories": 320
+  },
+  {
+    "name": "Veg salad",
+    "price": 18,
+    "category": "Salad",
+    "dietary": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "allergens": [],
+    "spiceLevel": 0,
+    "calories": 280
+  },
+  {
+    "name": "Clover Salad",
+    "price": 16,
+    "category": "Salad",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 0,
+    "calories": 340
+  },
+  {
+    "name": "Chicken Salad",
+    "price": 24,
+    "category": "Salad",
+    "dietary": [],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 480
+  },
+  {
+    "name": "Lasagna Rolls",
+    "price": 14,
+    "category": "Rolls",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 1,
+    "calories": 520
+  },
+  {
+    "name": "Peri Peri Rolls",
+    "price": 12,
+    "category": "Rolls",
+    "dietary": [],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 3,
+    "calories": 460
+  },
+  {
+    "name": "Chicken Rolls",
+    "price": 20,
+    "category": "Rolls",
+    "dietary": [],
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "spiceLevel": 1,
+    "calories": 500
+  },
+  {
+    "name": "Veg Rolls",
+    "price": 15,
+    "category": "Rolls",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "spiceLevel": 1,
+    "calories": 380
+  },
+  {
+    "name": "Ripple Ice Cream",
+    "price": 14,
+    "category": "Deserts",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 290
+  },
+  {
+    "name": "Fruit Ice Cream",
+    "price": 22,
+    "category": "Deserts",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "calories": 260
+  },
+  {
+    "name": "Jar Ice Cream",
+    "price": 10,
+    "category": "Deserts",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "spiceLevel": 0,
+    "calories": 420
+  },
+  {
+    "name": "Vanilla Ice Cream",
+    "price": 12,
+    "category": "Deserts",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 250
+  },
+  {
+    "name": "Chicken Sandwich",
+    "price": 12,
+    "category": "Sandwich",
+    "dietary": [],
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 450
+  },
+  {
+    "name": "Vegan Sandwich",
+    "price": 18,
+    "category": "Sandwich",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy",
+      "sesame"
+    ],
+    "spiceLevel": 0,
+    "calories": 400
+  },
+  {
+    "name": "Grilled Sandwich",
+    "price": 16,
+    "category": "Sandwich",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "calories": 520
+  },
+  {
+    "name": "Bread Sandwich",
+    "price": 24,
+    "category": "Sandwich",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 1,
+    "calories": 560
+  },
+  {
+    "name": "Cup Cake",
+    "price": 14,
+    "category": "Cake",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 380
+  },
+  {
+    "name": "Vegan Cake",
+    "price": 12,
+    "category": "Cake",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "spiceLevel": 0,
+    "calories": 340
+  },
+  {
+    "name": "Butterscotch Cake",
+    "price": 20,
+    "category": "Cake",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg",
+      "nuts"
+    ],
+    "spiceLevel": 0,
+    "calories": 460
+  },
+  {
+    "name": "Sliced Cake",
+    "price": 15,
+    "category": "Cake",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 400
+  },
+  {
+    "name": "Garlic Mushroom",
+    "price": 14,
+    "category": "Pure Veg",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 1,
+    "calories": 240
+  },
+  {
+    "name": "Fried Cauliflower",
+    "price": 22,
+    "category": "Pure Veg",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "spiceLevel": 2,
+    "calories": 430
+  },
+  {
+    "name": "Mix Veg Pulao",
+    "price": 10,
+    "category": "Pure Veg",
+    "dietary": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "allergens": [],
+    "spiceLevel": 1,
+    "calories": 380
+  },
+  {
+    "name": "Rice Zucchini",
+    "price": 12,
+    "category": "Pure Veg",
+    "dietary": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "allergens": [],
+    "spiceLevel": 0,
+    "calories": 320
+  },
+  {
+    "name": "Cheese Pasta",
+    "price": 12,
+    "category": "Pasta",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "calories": 620
+  },
+  {
+    "name": "Tomato Pasta",
+    "price": 18,
+    "category": "Pasta",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 1,
+    "calories": 480
+  },
+  {
+    "name": "Creamy Pasta",
+    "price": 16,
+    "category": "Pasta",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "calories": 650
+  },
+  {
+    "name": "Chicken Pasta",
+    "price": 24,
+    "category": "Pasta",
+    "dietary": [],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "spiceLevel": 1,
+    "calories": 700
+  },
+  {
+    "name": "Buttter Noodles",
+    "price": 14,
+    "category": "Noodles",
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "spiceLevel": 0,
+    "calories": 520
+  },
+  {
+    "name": "Veg Noodles",
+    "price": 12,
+    "category": "Noodles",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "spiceLevel": 2,
+    "calories": 460
+  },
+  {
+    "name": "Somen Noodles",
+    "price": 20,
+    "category": "Noodles",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "spiceLevel": 0,
+    "calories": 380
+  },
+  {
+    "name": "Cooked Noodles",
+    "price": 15,
+    "category": "Noodles",
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy",
+      "sesame"
+    ],
+    "spiceLevel": 2,
+    "calories": 440
+  }
+]
